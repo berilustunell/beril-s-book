@@ -1,0 +1,47 @@
+body {
+            width: 80%;
+            margin: 0 auto;
+            background-color: #b37d7db2;
+            padding: 20px;    
+        }
+
+        .mypinkcat{
+            font-size: 50px;
+            text-emphasis: underline;
+            color: brown;
+            background-color: blueviolet;
+        }
+        ul {
+            background-color: #8c4b5b ;
+            color: #371d1d;
+            padding: 10px;
+        }
+        p{
+            color: #392323
+        }
+        
+        .white{
+            color: white;
+        }
+        
+        .italic{
+            font-style: italic;
+            background-color: #965555;
+        }
+        .maincontent {
+            width: 70%;
+            float: left;
+            padding: 10px;
+        }
+        .myfount> {
+            font-family: "Merriweather", serif;font-optical-sizing: auto;
+            font-weight: <weight>;
+            font-style: italic;
+            font-variation-settings:"wdth" 100;
+}
+
+  
+
+        
+ 
+       
